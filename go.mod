@@ -2,7 +2,7 @@ module github.com/datum-labs/multicluster-store
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	go.etcd.io/etcd/api/v3 v3.7.4
